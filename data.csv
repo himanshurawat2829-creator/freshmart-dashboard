@@ -1,0 +1,15 @@
+Product,Category,Sales,Stock,Month,Supplier
+Apples,Fruits,1200,80,January,GreenFarm
+Bananas,Fruits,950,120,January,Tropico
+Milk,Dairy,1500,60,January,DailyFresh
+Bread,Bakery,1100,40,January,BakeHouse
+Eggs,Dairy,1300,90,February,DailyFresh
+Oranges,Fruits,1400,70,February,CitrusCo
+Cheese,Dairy,1600,50,March,DailyFresh
+Tomatoes,Vegetables,1000,100,March,FarmBest
+Potatoes,Vegetables,900,140,April,FarmBest
+Chicken,Meat,2000,30,April,MeatHub
+Yogurt,Dairy,1250,75,May,DailyFresh
+Lettuce,Vegetables,800,110,May,GreenLeaf
+Rice,Grains,1700,150,June,AgroPlus
+Pasta,Grains,1450,130,June,AgroPlus
